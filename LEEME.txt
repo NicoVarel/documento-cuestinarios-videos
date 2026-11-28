@@ -1,0 +1,1 @@
+Abre index.html en Chrome o Edge. Mantén styles.css, script.js y la carpeta assets junto a index.html. Para GitHub Pages, sube estos archivos y la carpeta assets a la raíz del repositorio. El enlace a Skool requiere internet.
