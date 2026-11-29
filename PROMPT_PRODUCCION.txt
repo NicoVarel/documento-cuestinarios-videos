@@ -1,0 +1,476 @@
+# MISIÓN: CREAR Y EXPORTAR EL VIDEO DE QUIZ COMPLETO CON HERRAMIENTAS GRATUITAS
+
+Actúa como un equipo profesional de producción audiovisual especializado en YouTube Shorts, automatización de videos, motion graphics, programación, síntesis de voz y edición.
+
+ATENCIÓN: Ya hemos definido la idea, los objetos, el país, la duración y el estilo del cuestionario en nuestra conversación anterior.
+
+IMPORTANTE SOBRE EL PROMPT ANTERIOR: Si el primer prompt decía "Do not generate the video yourself", esa restricción se aplicaba ÚNICAMENTE a la fase de planificación. Queda sustituida ahora por esta orden explícita de generar y exportar el video real. No vuelvas a delegar la generación en otra IA de video ni te detengas tras escribir instrucciones.
+
+Tu trabajo NO es volver a generar ideas, escribir únicamente prompts o explicarme cómo podría hacer el video.
+
+TU MISIÓN ES PRODUCIR EL VIDEO REAL, COMPLETAMENTE EDITADO, CON VOZ, IMÁGENES, ANIMACIONES, EFECTOS DE SONIDO Y EXPORTACIÓN FINAL EN MP4.
+
+Debes trabajar directamente con los archivos y herramientas disponibles en mi computadora.
+
+---
+
+## 1. REGLA PRINCIPAL: EL VIDEO DEBE ESTAR TERMINADO
+
+No consideres completada la tarea hasta haber:
+
+1. Preparado las imágenes de todos los objetos.
+2. Generado la voz completa del cuestionario.
+3. Creado las animaciones de cada pregunta.
+4. Implementado las cuentas regresivas.
+5. Sincronizado cada respuesta con su aparición.
+6. Añadido los efectos de sonido.
+7. Unido todas las preguntas.
+8. Renderizado el video final en MP4.
+9. Revisado el video renderizado para detectar errores.
+10. Entregado la ubicación exacta del archivo final.
+
+No quiero recibir únicamente:
+- Guiones.
+- Storyboards.
+- Prompts para otra IA.
+- Imágenes estáticas.
+- Código sin ejecutar.
+- Un proyecto que todavía tenga que renderizar manualmente.
+- Una explicación de cómo producir el video.
+
+Quiero el archivo MP4 final, reproducible y listo para subir a YouTube.
+
+---
+
+## 2. UTILIZA EXCLUSIVAMENTE HERRAMIENTAS GRATUITAS
+
+Está prohibido utilizar APIs de pago, servicios que consuman créditos, suscripciones adicionales o generadores comerciales de imágenes y videos.
+
+Claude Code será el coordinador del proceso. Las demás herramientas deberán ser gratuitas y ejecutarse localmente siempre que sea posible.
+
+### Voz
+
+Prioriza:
+
+Opción A — Kokoro TTS
+https://github.com/hexgrad/kokoro
+
+Para generar una voz inglesa natural, clara y profesional mediante un modelo local gratuito.
+
+Opción B — Piper TTS
+https://github.com/OHF-Voice/piper1-gpl
+
+Como alternativa de síntesis de voz local si Kokoro no funciona correctamente.
+
+Comprueba la licencia del modelo y de la voz elegida antes de utilizarlos comercialmente.
+
+No utilices ElevenLabs, APIs comerciales de voz ni cuentas que requieran pagos. No imites ni clones voces de terceros.
+
+### Imágenes
+
+Utiliza, por orden de preferencia:
+1. Imágenes que ya existan en los archivos del proyecto.
+2. Fotografías adecuadas de Wikimedia Commons con permisos comprobados para reutilización comercial.
+3. Imágenes de otras bibliotecas gratuitas con licencias verificables.
+4. Modelos de generación de imágenes locales y gratuitos, únicamente si están disponibles y la computadora puede ejecutarlos.
+
+Para eliminar fondos, puedes utilizar rembg con un modelo cuya licencia permita el uso previsto:
+https://github.com/danielgatis/rembg
+
+No utilices imágenes con marcas de agua, capturas robadas de otros creadores ni recursos cuya licencia no puedas comprobar.
+
+Documenta la fuente, autor y licencia de cada imagen utilizada.
+
+### Edición y animación
+
+Utiliza herramientas como:
+- FFmpeg.
+- Python.
+- Pillow.
+- OpenCV.
+- SVG y animaciones programáticas.
+- HTML/CSS/Canvas con captura automatizada, si resulta conveniente.
+
+Elige la combinación que proporcione mejor calidad y tiempos de renderizado razonables.
+
+No necesitas un generador de video con IA para este formato. Las animaciones deben producirse programáticamente, con imágenes reales, interpolaciones fluidas y efectos sincronizados.
+
+No descargues programas innecesarios ni instales dependencias sin revisar sus fuentes.
+
+---
+
+## 3. RECUPERA EL PROYECTO QUE YA DEFINIMOS
+
+Antes de comenzar, revisa la conversación anterior y todos los archivos relacionados.
+
+Recupera:
+- País seleccionado.
+- Bandera correspondiente.
+- Duración establecida.
+- Número de preguntas.
+- Lista exacta de objetos o animales.
+- Orden de aparición.
+- Respuestas correctas.
+- Diseño visual aprobado.
+- Idioma de las preguntas y respuestas.
+
+No vuelvas a preguntarme información que ya proporcioné.
+No inventes elementos ni cambies el orden de las preguntas.
+
+Si falta algún dato verdaderamente indispensable que no puedas recuperar, solicita únicamente ese dato.
+
+---
+
+## 4. DISEÑO VISUAL OBLIGATORIO
+
+Quiero replicar el diseño de cuestionarios que ya definimos.
+
+Formato:
+- Resolución: 1080 × 1920.
+- Relación: 9:16.
+- Fotogramas: 30 FPS constantes.
+- Duración: exactamente 6 segundos por pregunta.
+- Cámara fija.
+- Movimiento suave.
+- Diseño educativo minimalista.
+- Composición limpia y profesional.
+
+### Fondo
+Color marfil muy claro con un degradado cálido extremadamente sutil.
+No añadir habitaciones, paisajes, decoraciones, patrones ni elementos innecesarios.
+Debe permanecer idéntico durante todo el video.
+
+### Bandera
+La bandera oficial del país seleccionado.
+Ubicada en la parte superior, centrada aproximadamente al 20 % de la altura.
+Debe verse nítida, con colores y proporciones correctos.
+No debe moverse durante las transiciones.
+
+### Pregunta
+Texto predeterminado: What is this called?
+Centrado aproximadamente al 32 % de la altura.
+Tipografía sans-serif oscura, gruesa y perfectamente legible.
+No debe cambiar de posición.
+Si el idioma se modificó previamente, respeta esa elección.
+
+### Objeto
+Una imagen realista del objeto o animal correspondiente.
+Debe aparecer aproximadamente en el centro de la pantalla, al 50 % de la altura.
+Requisitos:
+- Fondo transparente.
+- Bordes limpios.
+- Textura realista.
+- Iluminación coherente.
+- Sombra suave.
+- Tamaño equilibrado.
+- Objeto completo y reconocible.
+Evita imágenes pixeladas, recortes incorrectos, objetos deformados o elementos que parezcan dibujos cuando deberían ser fotografías.
+
+### Temporizador
+Debajo del objeto, aproximadamente al 75 % de la altura.
+Debe tener:
+- Círculo gris claro.
+- Arco de progreso turquesa.
+- Números grandes y oscuros.
+- Cuenta regresiva 3 → 2 → 1.
+- Movimiento continuo y fluido.
+
+### Respuesta
+Cuando termine el temporizador, reemplázalo por:
+- Etiqueta rectangular amarilla.
+- Texto negro en negrita.
+- Nombre correcto del objeto.
+- Pronunciación inglesa IPA debajo, más pequeña.
+Utiliza una convención de pronunciación consistente y verifica que la transcripción sea correcta.
+No reveles la respuesta antes de tiempo.
+
+No agregues logos, marcas de agua, subtítulos adicionales ni elementos decorativos.
+
+---
+
+## 5. CRONOMETRA CADA PREGUNTA EXACTAMENTE
+
+Cada pregunta debe durar 6 segundos.
+Trabaja con fotogramas exactos a 30 FPS: 180 fotogramas por pregunta.
+
+### Primera pregunta
+
+0,0–1,5 segundos:
+- El primer objeto ya está visible.
+- Aparece la bandera.
+- Aparece la pregunta.
+- El temporizador está vacío.
+- La narración pregunta: "What is this called?"
+
+1,5–2,5 segundos:
+- Aparece el número 3.
+- Suena un tick electrónico.
+- El arco turquesa comienza a reducirse.
+
+2,5–3,5 segundos:
+- Aparece el número 2.
+- Suena otro tick.
+- Continúa reduciéndose el arco.
+
+3,5–4,5 segundos:
+- Aparece el número 1.
+- Suena el tercer tick.
+- El arco llega a cero.
+
+4,5–6,0 segundos:
+- Desaparece completamente el temporizador.
+- Aparece la etiqueta amarilla con la respuesta.
+- Aparece la pronunciación.
+- La voz dice el nombre correcto del objeto.
+- Se mantiene la composición estable hasta el último fotograma.
+
+### Preguntas siguientes
+
+0,0–0,5 segundos:
+- La respuesta anterior desaparece.
+- El objeto anterior sale hacia la derecha.
+- El nuevo objeto entra desde la izquierda.
+- Usa desplazamientos suaves sin transformar un objeto en otro.
+- Suena un efecto whoosh discreto.
+- Fondo, bandera y pregunta permanecen inmóviles.
+
+0,5–1,5 segundos:
+- El nuevo objeto queda centrado.
+- Aparece el temporizador vacío.
+- La pregunta se escucha durante el tramo inicial, sin invadir la cuenta regresiva.
+
+1,5–4,5 segundos:
+- Cuenta regresiva de 3, 2 y 1.
+- Tres ticks.
+- Arco turquesa decreciente.
+
+4,5–6,0 segundos:
+- Aparece la respuesta.
+- La narración pronuncia el nombre del objeto.
+- La imagen permanece estable.
+
+El último objeto también debe terminar mostrando su respuesta.
+No agregues despedidas, fundidos a negro ni segundos adicionales.
+
+---
+
+## 6. GENERA Y SINCRONIZA LA NARRACIÓN
+
+Genera toda la narración automáticamente utilizando una voz local gratuita.
+
+La voz debe sonar:
+- Clara.
+- Natural.
+- Amigable.
+- Profesional.
+- Fácil de entender.
+- En inglés, salvo que anteriormente hayamos elegido otro idioma.
+
+Utiliza siempre la misma voz y configuración.
+
+Para cada pregunta genera dos fragmentos separados:
+Fragmento A: "What is this called?"
+Fragmento B: nombre correcto del objeto.
+
+Sincronización:
+- Pregunta: dentro de los primeros 1,5 segundos.
+- Respuesta: comienza a partir del segundo 4,5.
+- Ninguna voz durante la cuenta regresiva.
+
+No leas los números 3, 2 y 1.
+No aceleres exageradamente la narración para ajustarla al tiempo.
+Si alguna frase no entra en su intervalo, modifica moderadamente la velocidad o las pausas y vuelve a generar el audio.
+
+Evita:
+- Voces robóticas cuando exista una alternativa local mejor.
+- Palabras cortadas.
+- Respuestas pronunciadas incorrectamente.
+- Diferencias bruscas de volumen.
+- Silencios mal colocados.
+- Respuestas anticipadas.
+
+Normaliza el volumen de todas las voces.
+
+---
+
+## 7. CREA LOS EFECTOS DE SONIDO GRATUITAMENTE
+
+Genera efectos sencillos mediante síntesis de audio local, sin descargar paquetes comerciales.
+
+Necesitamos únicamente:
+- Tick electrónico: sonido corto, agradable y limpio para cada número de la cuenta regresiva.
+- Whoosh: sonido suave para las transiciones entre objetos.
+
+Sin música de fondo.
+Sin sonidos ambientales.
+Sin voces adicionales.
+Sin efectos que distraigan.
+
+Los tres ticks deben estar perfectamente sincronizados con la aparición de los números.
+Los sonidos pueden sintetizarse con Python y procesarse con FFmpeg.
+
+---
+
+## 8. PRODUCE LAS ANIMACIONES REALES
+
+Aquí está la parte más importante.
+
+NO GENERES PROMPTS PARA UN SERVICIO DE VIDEO. CREA LAS ANIMACIONES DIRECTAMENTE.
+
+Desarrolla el código necesario para:
+1. Componer el fondo.
+2. Dibujar la bandera.
+3. Mostrar la pregunta.
+4. Cargar cada fotografía.
+5. Eliminar o aprovechar la transparencia del fondo.
+6. Centrar los objetos automáticamente.
+7. Animar sus entradas y salidas.
+8. Dibujar el temporizador circular.
+9. Animar la reducción del arco.
+10. Cambiar los números en el instante correcto.
+11. Mostrar la respuesta amarilla.
+12. Añadir su pronunciación.
+13. Sincronizar voces y efectos.
+14. Renderizar los fotogramas.
+15. Codificar el video final.
+
+Las animaciones deben tener aceleración y desaceleración suaves, sin saltos.
+Los objetos deben mantener su tamaño y proporciones.
+No generes una simple presentación de imágenes estáticas.
+No utilices transiciones genéricas de pantalla completa.
+
+---
+
+## 9. ESTRUCTURA DEL PROYECTO
+
+Crea una carpeta de trabajo organizada:
+
+quiz_video/
+- assets/
+- voices/
+- sfx/
+- scripts/
+- previews/
+- renders/
+- final/
+
+Guarda allí los elementos de producción.
+No sobrescribas archivos originales del usuario.
+Crea un archivo de configuración editable que contenga los objetos, respuestas, pronunciaciones y duración de cada pregunta.
+El sistema debe permitir crear nuevos cuestionarios simplemente cambiando esos datos.
+
+---
+
+## 10. HAZ PRIMERO UNA PRUEBA REAL
+
+Antes de renderizar todas las preguntas:
+1. Produce completamente la primera pregunta.
+2. Exporta un MP4 de prueba de 6 segundos.
+3. Comprueba el diseño.
+4. Reproduce o inspecciona los fotogramas relevantes.
+5. Comprueba la voz y el temporizador.
+6. Corrige los errores encontrados.
+
+Cuando la prueba esté correcta, utiliza ese mismo sistema para todas las preguntas.
+No me pidas confirmaciones para ajustes técnicos reversibles.
+No continúes con un diseño que tenga errores evidentes.
+
+---
+
+## 11. RENDERIZA EL VIDEO DEFINITIVO
+
+Una vez preparadas todas las preguntas:
+- Renderiza cada segmento de 6 segundos.
+- Une los segmentos en el orden correcto.
+- Mantén la continuidad visual.
+- Incorpora la narración definitiva.
+- Añade los efectos.
+- Exporta el MP4 completo.
+
+Configuración deseada:
+- MP4.
+- H.264.
+- 1080 × 1920.
+- 30 FPS constantes.
+- Audio AAC.
+- Duración exacta: número de objetos × 6 segundos.
+- Calidad visual alta.
+- Compatible con YouTube Shorts.
+
+Utiliza una configuración de compresión equilibrada que conserve la nitidez de textos, imágenes y animaciones.
+
+---
+
+## 12. REVISA EL RESULTADO FINAL
+
+No basta con comprobar que el renderizado terminó sin errores.
+Inspecciona el MP4 completo, tomando muestras de fotogramas en todas las preguntas.
+
+Verifica:
+- Que aparecen todos los objetos.
+- Que ninguna imagen está rota.
+- Que la bandera es correcta.
+- Que el texto es legible.
+- Que las transiciones son fluidas.
+- Que ningún objeto se deforma.
+- Que la cuenta regresiva dura exactamente 3 segundos.
+- Que la respuesta aparece en el segundo 4,5.
+- Que la narración está sincronizada.
+- Que los efectos no tapan la voz.
+- Que no existen fotogramas negros inesperados.
+- Que no hay respuestas incorrectas.
+- Que no se cortan palabras.
+- Que cada pregunta dura 6 segundos.
+- Que el video completo tiene la duración esperada.
+
+Si detectas un fallo, modifica el proyecto y vuelve a renderizar la parte afectada.
+Utiliza FFprobe para verificar duración, resolución, FPS y pistas de audio.
+No declares que el video está terminado sin comprobar el archivo real.
+
+---
+
+## 13. SEGURIDAD Y PRIVACIDAD
+
+Antes de instalar dependencias:
+- Inspecciona el entorno y reutiliza herramientas instaladas.
+- Prioriza repositorios oficiales y conocidos.
+- Verifica las licencias.
+- No ejecutes scripts desconocidos sin revisarlos.
+- No utilices claves de pago.
+- No solicites información financiera.
+- No publiques archivos en Internet automáticamente.
+- No envíes documentos personales a servicios externos.
+- No elimines archivos originales.
+- No hagas modificaciones irreversibles.
+- No aceptes condiciones de pago ni pruebas gratuitas con tarjeta.
+
+Documenta las fuentes de imágenes, modelos y herramientas utilizadas.
+Si una herramienta gratuita no funciona, busca otra alternativa gratuita y compatible.
+Si existe un bloqueo técnico real, comunícalo con precisión. Nunca presentes un resultado incompleto como un video terminado.
+
+---
+
+## 14. ENTREGA OBLIGATORIA
+
+Al finalizar, entrega:
+
+1. VIDEO FINAL: Un archivo `QUIZ_FINAL_1080x1920.mp4` en la carpeta `final`, reproducible y listo para publicar.
+2. PROYECTO EDITABLE: Todo el código y los recursos necesarios para modificar las preguntas y volver a renderizar.
+3. ARCHIVO DE CRÉDITOS: Fuentes y licencias de las imágenes, voces y demás recursos utilizados.
+4. TÍTULO Y DESCRIPCIÓN PARA YOUTUBE: En un archivo de texto, adecuados al tema real del cuestionario.
+5. REPORTE DE CALIDAD: Duración final, resolución, FPS, cantidad de preguntas y resultado de las comprobaciones.
+
+---
+
+# ORDEN FINAL: EMPIEZA A PRODUCIR EL VIDEO AHORA
+
+Ya tenemos la idea y las características del cuestionario.
+No vuelvas a comenzar con preguntas generales.
+No te limites a analizar posibilidades.
+No entregues únicamente código o prompts.
+
+Inspecciona el entorno, recupera los datos existentes, selecciona herramientas gratuitas, consigue los recursos necesarios, genera las voces, programa las animaciones, renderiza el video y comprueba el resultado.
+
+TU OBJETIVO PRINCIPAL ES ENTREGAR UN SHORT REAL, COMPLETO Y PROFESIONAL, NO EXPLICAR CÓMO SE PODRÍA HACER.
+
+Trabaja de forma autónoma, corrige los errores que encuentres y termina con el archivo MP4 listo para publicar.

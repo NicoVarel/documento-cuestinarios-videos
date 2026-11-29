@@ -1,1 +1,10 @@
-Abre index.html en Chrome o Edge. Mantén styles.css, script.js y la carpeta assets junto a index.html. Para GitHub Pages, sube estos archivos y la carpeta assets a la raíz del repositorio. El enlace a Skool requiere internet.
+GUÍA ACTUALIZADA — QUIZ CON IA CONTENT ACADEMY
+
+1. Abrí index.html en Chrome o Edge.
+2. Conservá juntos index.html, styles.css, script.js y assets/logo.png.
+3. Para publicar en GitHub Pages, subí esta carpeta completa a la raíz del repositorio.
+4. La página contiene dos prompts copiables: 1) planificación del quiz; 2) producción automática del MP4 con Claude Code.
+5. PROMPT_PRODUCCION.txt contiene el prompt 2, también incluido en la página.
+6. Todos los botones "Monetiza con IA" llevan a https://www.skool.com/ai-content-academy-5760
+
+IMPORTANTE: el HTML es una guía, no ejecuta Claude Code ni genera videos dentro del navegador. Claude debe ejecutarse en un entorno con permisos para usar archivos y herramientas locales. Las herramientas audiovisuales extra son gratuitas; Claude Code puede tener un costo propio.
